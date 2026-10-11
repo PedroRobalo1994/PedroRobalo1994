@@ -25,6 +25,20 @@ Since then I’ve been focused on **test automation** across multiple platforms 
 
 ---
 
+### 🌐 Live Projects
+
+Portfolio: **[pedrorobalo.com](https://pedrorobalo.com)**. All projects are hosted on Cloudflare Pages and deploy only after their tests pass.
+
+| Project | What it does |
+| --- | --- |
+| [Dose Segura](https://dosesegura.com) | Offline-first injectable-medication reference for Portuguese clinicians (installable PWA) |
+| [CUF Prepara](https://cuf-prepara.pedrorobalo.com) | Personalized colonoscopy prep plan for patients |
+| [PKD Digest](https://pkd-digest.pedrorobalo.com) | Weekly bilingual, human-reviewed digest on cystic kidney disease research |
+| [Pós-exame](https://pos-exame.pedrorobalo.com) | Patient education after a medical exam, opened from a printed QR code |
+| [Compressor de PDF](https://pdf.pedrorobalo.com) | Shrinks PDFs and phone photos to an upload limit, entirely in the browser |
+
+---
+
 ### 🛠️ Tech Stack
 
 **Languages & Frameworks**  
@@ -38,7 +52,8 @@ Since then I’ve been focused on **test automation** across multiple platforms 
 
 ### 📫 Let's Connect
 
-- 📧 Email: [pmrobalo@gmail.com](mailto:pmrobalo@gmail.com)
+- 🌐 Portfolio: [pedrorobalo.com](https://pedrorobalo.com)
+- 📧 Email: [pedro@pedrorobalo.com](mailto:pedro@pedrorobalo.com)
 - 💼 LinkedIn: [pedro-robalo-42a39212a](https://www.linkedin.com/in/pedro-robalo-42a39212a/)
 - 🐦 Twitter/X: [@PedroRobalo94](https://twitter.com/PedroRobalo94)
 - 📸 Instagram: [pedro_robalo94](https://www.instagram.com/pedro_robalo94)
